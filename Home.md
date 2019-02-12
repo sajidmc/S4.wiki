@@ -1,4 +1,5 @@
-This guide is for Purdue HPCs to compile S4 without root access. I have used nodes of [Brown](https://www.rcac.purdue.edu/compute/brown) and [Snyder](https://www.rcac.purdue.edu/compute/snyder/) and in both of them I could compile the code and run it with Anaconda Python. Please follow the steps below to compile:
+# How to compile the S4 Python Extension without root access
+This guide is for Purdue HPCs to compile Stanford Stratified Structure Solver (S4) without root access. I have used nodes of [Brown](https://www.rcac.purdue.edu/compute/brown) and [Snyder](https://www.rcac.purdue.edu/compute/snyder/) and in both of them I could compile the code and run it with Anaconda Python. Please follow the steps below to compile:
 
 1. Clone the git repository
 `git clone github.com/sajidmc/S4`
