@@ -3,6 +3,7 @@ This guide is for Purdue HPCs to compile Stanford Stratified Structure Solver (S
 
 1. Clone the git repository
 `git clone github.com/sajidmc/S4`
+
 2. Load correct version of python (3 or above). For Purdue's clusters, default python is python 2 and you have to use the following code to load 3.0. Consult with your IT department to get specific commands.
 `module spider anaconda`
 
