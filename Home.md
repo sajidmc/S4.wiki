@@ -8,8 +8,8 @@ This guide is for Purdue HPCs to compile S4 without root access. I have used nod
 `python --version`
 3. Edit the MakefileHPC and make sure all the library paths are correct. `MKL_HOME` and `MPI_HOME` must point to the actual path of the libraries. `mpiexec --test` gives you an error message with the path of the library. 
 4. Compile the library
-## `make clean`
-## `make -f MakefileHPC S4_pyext`
+### `make clean`
+### `make -f MakefileHPC S4_pyext`
 5. If compiled correctly, the linker will create a so file in build/lib.library_version folder. Find out the name of the created file and check if libraries are linked correctly. `ldd` command gives you the list of the paths:
 `ls build`
 `ldd build/lib.linux-x86_64-3.6/S4.cpython-36m-x86_64-linux-gnu.so`
