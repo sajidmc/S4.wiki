@@ -4,12 +4,13 @@ This guide is for Purdue HPCs to compile Stanford Stratified Structure Solver (S
 1. Clone the git repository
 `git clone github.com/sajidmc/S4`
 
-2. Load correct version of python (3 or above). For Purdue's clusters, default python is python 2 and you have to use the following code to load 3.0. Consult with your IT department to get specific commands.
+2. Load correct version of python (3 or above). Check your version with the command: `python --version`
+(For Purdue's clusters, the default python version is 2 and you have to use the following code to load 3.0. Consult with your IT department to get specific commands.
 `module spider anaconda`
 
-`module load anaconda/5.1.0-py36`
+`module load anaconda/5.1.0-py36`)
 
-`python --version`
+
 
 3. Edit the MakefileHPC and make sure all the library paths are correct. `MKL_HOME` and `MPI_HOME` must point to the actual path of the libraries. `mpiexec --test` gives you an error message with the path of the library. 
 
